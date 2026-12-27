@@ -1,0 +1,8 @@
+{
+    "name": "FuzzySlippers.RetroConsole.Check",
+    "rootNamespace": "FuzzySlippers.RetroConsole",
+    "references": [],
+    "includePlatforms": ["Editor"],
+    "autoReferenced": false,
+    "versionDefines": [{ "name": "com.unity.render-pipelines.universal", "expression": "17.0.0", "define": "RETRO_URP_17" }]
+}
