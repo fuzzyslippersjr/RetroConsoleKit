@@ -1,0 +1,16 @@
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+Build/
+Builds/
+*.csproj
+*.sln
+*.unitypackage
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Assets/RetroConsoleKit_Generated/
+Assets/RetroConsoleKit_Generated.meta
